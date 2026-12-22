@@ -37,7 +37,7 @@
     "@types/lodash-es": "4.17.12",
     "@vitest/ui": "3.2.7",
     "jsdom": "26.1.0",
-    "vitest": "3.2.7"
+    "vitest": "4.1.11"
   },
   "dependencies": {
     "@babel/preset-env": "7.29.7",
